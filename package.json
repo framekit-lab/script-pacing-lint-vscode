@@ -1,0 +1,67 @@
+{
+  "name": "script-pacing-lint",
+  "displayName": "Script Pacing Lint",
+  "description": "Offline spoken narration duration estimator, storyboard shot pacing auditor, and SRT/VTT subtitle line-wrapping linter from the VS Code Command Palette.",
+  "version": "0.1.0",
+  "publisher": "visualcraft-lab",
+  "author": {
+    "name": "framekit-lab",
+    "email": "hello@sagacut.com"
+  },
+  "license": "MIT",
+  "homepage": "https://sagacut.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/framekit-lab/script-pacing-lint-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/framekit-lab/script-pacing-lint-vscode/issues"
+  },
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "script",
+    "narration",
+    "pacing",
+    "storyboard",
+    "srt",
+    "vtt",
+    "subtitles",
+    "linter"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "scriptPacingLint.estimateDuration",
+        "title": "Script Pacing Lint: Estimate Active Script Duration"
+      },
+      {
+        "command": "scriptPacingLint.auditStoryboard",
+        "title": "Script Pacing Lint: Audit Storyboard Pacing"
+      },
+      {
+        "command": "scriptPacingLint.chunkSubtitles",
+        "title": "Script Pacing Lint: Generate Timed SRT / VTT Cues"
+      },
+      {
+        "command": "scriptPacingLint.lintSubtitles",
+        "title": "Script Pacing Lint: Lint Active SRT / VTT Line Wrapping"
+      },
+      {
+        "command": "scriptPacingLint.insertSampleScript",
+        "title": "Script Pacing Lint: Open Sample Narration Script"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/script-pacing-lint.test.js"
+  }
+}
